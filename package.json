@@ -1,0 +1,12 @@
+{
+  "name": "my-render-app",
+  "version": "1.0.0",
+  "description": "Simple Render-ready Node.js app with Bootstrap",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
